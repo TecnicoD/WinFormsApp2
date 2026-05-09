@@ -5,6 +5,8 @@ namespace WinFormsApp2
         public Form1()
         {
             InitializeComponent();
+
+            // Create a new instance of the custom controldgf
         }
     }
 }
