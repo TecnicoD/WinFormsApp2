@@ -5,7 +5,7 @@ namespace WinFormsApp2
         public Form1()
         {
             InitializeComponent();
-            //comentario
+            //comentario de prueba
         }
     }
 }
